@@ -1,0 +1,27 @@
+LightningStrike_Additive_Standard_15x5.png sprites=75 cell=256x512 uniform=True pivot=True order=True
+LightningStrike_Alpha_Standard_15x5.png sprites=75 cell=256x512 uniform=True pivot=True order=True
+LightningStrike_Branches_Standard_15x5.png sprites=75 cell=256x512 uniform=True pivot=True order=True
+LightningStrike_Glow_Standard_15x5.png sprites=75 cell=256x512 uniform=True pivot=True order=True
+LightningStrike_GroundDischarge_Standard_15x5.png sprites=75 cell=256x512 uniform=True pivot=True order=True
+LightningStrike_ImpactBurst_Standard_15x5.png sprites=75 cell=256x512 uniform=True pivot=True order=True
+LightningStrike_MainLightning_Standard_15x5.png sprites=75 cell=256x512 uniform=True pivot=True order=True
+LightningStrike_Mask_Standard_15x5.png sprites=75 cell=256x512 uniform=True pivot=True order=True
+LightningStrike_Residual_Standard_15x5.png sprites=75 cell=256x512 uniform=True pivot=True order=True
+LightningStrike_Shockwave_Standard_15x5.png sprites=75 cell=256x512 uniform=True pivot=True order=True
+LightningStrike_Sparks_Standard_15x5.png sprites=75 cell=256x512 uniform=True pivot=True order=True
+pipeline=LightningStrike2D_URP
+t=0.25 frame=8 light=0.12 visible=True
+t=0.50 frame=16 light=0.83 visible=True
+t=0.60 frame=19 light=3.20 visible=True
+t=0.63 frame=19 light=3.20 visible=True
+t=0.80 frame=25 light=1.28 visible=True
+t=1.00 frame=31 light=0.70 visible=True
+t=1.25 frame=38 light=2.45 visible=True
+t=1.70 frame=52 light=0.41 visible=True
+t=2.30 frame=70 light=0.16 visible=True
+t=2.60 frame=79 light=0.00 visible=False
+toggle shockwave off -> renderer enabled=False, sparks off -> False
+LightningStrike2D_Alpha clip length=2.533s fps=30 loop=False states=2 sprites: t=0.00:01 t=0.60:19 t=2.45:74 t=2.50:none
+LightningStrike2D_Additive clip length=2.533s fps=30 loop=False states=2 sprites: t=0.00:01 t=0.60:19 t=2.45:74 t=2.50:none
+duration=2.500s frames=75 loopInterval=3
+errors=0

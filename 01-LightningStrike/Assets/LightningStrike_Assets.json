@@ -1,0 +1,345 @@
+{
+ "frames": 75,
+ "fps": 30,
+ "impact_frame": 19,
+ "frame_size": [
+  512,
+  1024
+ ],
+ "pivot": [
+  0.5,
+  0.12
+ ],
+ "seed": 7,
+ "sheets": {
+  "SpriteSheets/LightningStrike_Alpha_HQ_8x2_1of5.png": {
+   "cell": [
+    512,
+    1024
+   ],
+   "cols": 8,
+   "rows": 2,
+   "frames": 16,
+   "first_frame": 1,
+   "size": [
+    4096,
+    2048
+   ]
+  },
+  "SpriteSheets/LightningStrike_Alpha_HQ_8x2_2of5.png": {
+   "cell": [
+    512,
+    1024
+   ],
+   "cols": 8,
+   "rows": 2,
+   "frames": 16,
+   "first_frame": 17,
+   "size": [
+    4096,
+    2048
+   ]
+  },
+  "SpriteSheets/LightningStrike_Alpha_HQ_8x2_3of5.png": {
+   "cell": [
+    512,
+    1024
+   ],
+   "cols": 8,
+   "rows": 2,
+   "frames": 16,
+   "first_frame": 33,
+   "size": [
+    4096,
+    2048
+   ]
+  },
+  "SpriteSheets/LightningStrike_Alpha_HQ_8x2_4of5.png": {
+   "cell": [
+    512,
+    1024
+   ],
+   "cols": 8,
+   "rows": 2,
+   "frames": 16,
+   "first_frame": 49,
+   "size": [
+    4096,
+    2048
+   ]
+  },
+  "SpriteSheets/LightningStrike_Alpha_HQ_8x2_5of5.png": {
+   "cell": [
+    512,
+    1024
+   ],
+   "cols": 8,
+   "rows": 2,
+   "frames": 11,
+   "first_frame": 65,
+   "size": [
+    4096,
+    2048
+   ]
+  },
+  "SpriteSheets/LightningStrike_Alpha_Standard_15x5.png": {
+   "cell": [
+    256,
+    512
+   ],
+   "cols": 15,
+   "rows": 5,
+   "frames": 75,
+   "first_frame": 1,
+   "size": [
+    3840,
+    2560
+   ]
+  },
+  "SpriteSheets/LightningStrike_Alpha_Light_15x5.png": {
+   "cell": [
+    128,
+    256
+   ],
+   "cols": 15,
+   "rows": 5,
+   "frames": 75,
+   "first_frame": 1,
+   "size": [
+    1920,
+    1280
+   ]
+  },
+  "Flipbooks/LightningStrike_Additive_Standard_15x5.png": {
+   "cell": [
+    256,
+    512
+   ],
+   "cols": 15,
+   "rows": 5,
+   "frames": 75,
+   "first_frame": 1,
+   "size": [
+    3840,
+    2560
+   ]
+  },
+  "Flipbooks/LightningStrike_Additive_Light_15x5.png": {
+   "cell": [
+    128,
+    256
+   ],
+   "cols": 15,
+   "rows": 5,
+   "frames": 75,
+   "first_frame": 1,
+   "size": [
+    1920,
+    1280
+   ]
+  },
+  "Masks/LightningStrike_Mask_Standard_15x5.png": {
+   "cell": [
+    256,
+    512
+   ],
+   "cols": 15,
+   "rows": 5,
+   "frames": 75,
+   "first_frame": 1,
+   "size": [
+    3840,
+    2560
+   ]
+  },
+  "Layers/LightningStrike_Residual_Standard_15x5.png": {
+   "cell": [
+    256,
+    512
+   ],
+   "cols": 15,
+   "rows": 5,
+   "frames": 75,
+   "first_frame": 1,
+   "size": [
+    3840,
+    2560
+   ]
+  },
+  "Layers/LightningStrike_Shockwave_Standard_15x5.png": {
+   "cell": [
+    256,
+    512
+   ],
+   "cols": 15,
+   "rows": 5,
+   "frames": 75,
+   "first_frame": 1,
+   "size": [
+    3840,
+    2560
+   ]
+  },
+  "Layers/LightningStrike_GroundDischarge_Standard_15x5.png": {
+   "cell": [
+    256,
+    512
+   ],
+   "cols": 15,
+   "rows": 5,
+   "frames": 75,
+   "first_frame": 1,
+   "size": [
+    3840,
+    2560
+   ]
+  },
+  "Layers/LightningStrike_Branches_Standard_15x5.png": {
+   "cell": [
+    256,
+    512
+   ],
+   "cols": 15,
+   "rows": 5,
+   "frames": 75,
+   "first_frame": 1,
+   "size": [
+    3840,
+    2560
+   ]
+  },
+  "Layers/LightningStrike_MainLightning_Standard_15x5.png": {
+   "cell": [
+    256,
+    512
+   ],
+   "cols": 15,
+   "rows": 5,
+   "frames": 75,
+   "first_frame": 1,
+   "size": [
+    3840,
+    2560
+   ]
+  },
+  "Layers/LightningStrike_ImpactBurst_Standard_15x5.png": {
+   "cell": [
+    256,
+    512
+   ],
+   "cols": 15,
+   "rows": 5,
+   "frames": 75,
+   "first_frame": 1,
+   "size": [
+    3840,
+    2560
+   ]
+  },
+  "Layers/LightningStrike_Sparks_Standard_15x5.png": {
+   "cell": [
+    256,
+    512
+   ],
+   "cols": 15,
+   "rows": 5,
+   "frames": 75,
+   "first_frame": 1,
+   "size": [
+    3840,
+    2560
+   ]
+  },
+  "Layers/LightningStrike_Glow_Standard_15x5.png": {
+   "cell": [
+    256,
+    512
+   ],
+   "cols": 15,
+   "rows": 5,
+   "frames": 75,
+   "first_frame": 1,
+   "size": [
+    3840,
+    2560
+   ]
+  }
+ },
+ "light_curve": [
+  0.0,
+  0.0067,
+  0.0133,
+  0.02,
+  0.0267,
+  0.0333,
+  0.04,
+  0.0467,
+  0.0533,
+  0.06,
+  0.0667,
+  0.0733,
+  0.18,
+  0.23,
+  0.28,
+  0.33,
+  0.38,
+  0.6,
+  1.28,
+  1.04,
+  0.704,
+  0.92,
+  0.608,
+  0.56,
+  0.512,
+  0.464,
+  0.416,
+  0.368,
+  0.32,
+  0.32,
+  0.28,
+  0.2744,
+  0.2689,
+  0.2633,
+  0.2577,
+  0.385,
+  0.525,
+  0.98,
+  0.805,
+  0.595,
+  0.42,
+  0.3687,
+  0.3382,
+  0.3076,
+  0.277,
+  0.2465,
+  0.2159,
+  0.1853,
+  0.1798,
+  0.1742,
+  0.1686,
+  0.1631,
+  0.1575,
+  0.1519,
+  0.1464,
+  0.1408,
+  0.1352,
+  0.1297,
+  0.1241,
+  0.1185,
+  0.113,
+  0.1074,
+  0.1018,
+  0.0963,
+  0.0907,
+  0.0851,
+  0.0795,
+  0.074,
+  0.0684,
+  0.0628,
+  0.0573,
+  0.0517,
+  0.0461,
+  0.0406,
+  0.035
+ ]
+}
