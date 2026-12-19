@@ -15,7 +15,7 @@ The 3D counterparts live in [Stylized Game VFX](https://github.com/gonutyun-sket
 A side-view lightning strike for 2D games: a forked leader, one smear frame, a hard impact frame, ground discharge spreading left and right, a torn shockwave, sparks, a second strike down the same channel and a broken-up fade. 75 frames at 30 fps, 2.5 seconds.
 
 - [Project and quick start](01-LightningStrike/README.md) · [Download Unity package](01-LightningStrike/Unity/LightningStrike2D_URP2D.unitypackage?raw=true) · [Sprite sheets](01-LightningStrike/Assets/SpriteSheets/) · [PNG sequences](01-LightningStrike/Assets/PNGSequence/)
-- [User guide](01-LightningStrike/Documentation/USER_GUIDE.md) · [Unity guide](01-LightningStrike/Documentation/UNITY_GUIDE.md) · [Technical guide](01-LightningStrike/Documentation/TECHNICAL_GUIDE.md) · [Validation](01-LightningStrike/Documentation/VALIDATION.md)
+- [User guide](01-LightningStrike/Documentation/USER_GUIDE.md) · [Unity guide](01-LightningStrike/Documentation/UNITY_GUIDE.md) · [Technical guide](01-LightningStrike/Documentation/TECHNICAL_GUIDE.md) · [Validation](01-LightningStrike/Documentation/VALIDATION.md) · [한국어 가이드](01-LightningStrike/Documentation/GUIDE_KO.md)
 - [License](01-LightningStrike/LICENSE.md) · [Third-party notices](01-LightningStrike/THIRD_PARTY_NOTICES.md)
 
 ## Downloading

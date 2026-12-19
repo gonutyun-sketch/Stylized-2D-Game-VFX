@@ -29,7 +29,7 @@ Every frame is generated from vector shapes and kept in separate layers. Nothing
 | `Source/LightningStrike2D.aseprite` | Editable layered file: 8 layers, 75 frames, phase tags |
 | `Scripts/` | Python generator, asset exporter, showcase renderer, Aseprite builder |
 | `Unity/LightningStrike2D_URP2D.unitypackage` | Unity 6 URP 2D sample: prefabs, Animator clips, materials, shaders, 2D light, demo scene |
-| `Documentation/` | User, Unity, Godot and technical guides, compatibility and validation reports |
+| `Documentation/` | User, Unity, Godot and technical guides, a Korean guide (`GUIDE_KO.md`), compatibility and validation reports |
 
 ## Features
 
@@ -44,7 +44,7 @@ Every frame is generated from vector shapes and kept in separate layers. Nothing
 
 **Any engine.** Import `Assets/SpriteSheets/LightningStrike_Alpha_Standard_15x5.png`, slice it into 15 × 5 cells of 256 × 512, play the 75 frames at 30 fps without looping and set the pivot to x 0.5, y 0.12. Put the pivot on the ground line.
 
-**Unity 6 (URP 2D Renderer).** Import `Unity/LightningStrike2D_URP2D.unitypackage`, open `Assets/Dotmoss/LightningStrike2D/Scenes/LightningStrike2D_Demo.unity` and press Play. Drag a prefab from `Prefabs/` into your scene. See the [Unity guide](Documentation/UNITY_GUIDE.md).
+**Unity 6 (URP 2D Renderer).** Import `Unity/LightningStrike2D_URP2D.unitypackage`, open `Assets/Dotmoss/LightningStrike2D/Scenes/LightningStrike2D_Demo.unity` and press Play. Drag a prefab from `Prefabs/` into your scene. See the [Unity guide](Documentation/UNITY_GUIDE.md). 한국어 안내: [GUIDE_KO.md](Documentation/GUIDE_KO.md).
 
 **Godot 4.** See the [Godot guide](Documentation/GODOT_GUIDE.md). It has not been tested.
 
